@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-24T09:50:35.051168",
+  "lastUpdated": "2026-11-30T16:05:04.575827",
   "teams": {
     "nebraska-cornhuskers": {
       "espn_id": "158",
@@ -190,12 +190,15 @@
           "seasontype": 2,
           "competitors": [
             {
-              "winner": false,
+              "winner": true,
               "team_id": "158",
               "team_nickname": "Nebraska",
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-              "score": null,
+              "score": {
+                "value": 101.0,
+                "displayValue": "101"
+              },
               "gameRank": 21
             },
             {
@@ -204,7 +207,10 @@
               "team_nickname": "Southern",
               "slug": "southern-jaguars",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
-              "score": null,
+              "score": {
+                "value": 72.0,
+                "displayValue": "72"
+              },
               "gameRank": 99
             }
           ]
@@ -220,7 +226,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
@@ -253,7 +259,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             }
           ]
         },
@@ -277,7 +283,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             }
           ]
         },
@@ -292,7 +298,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
@@ -316,7 +322,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
@@ -340,7 +346,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
@@ -364,7 +370,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
@@ -388,7 +394,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
@@ -397,7 +403,7 @@
               "slug": "michigan-state-spartans",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
               "score": null,
-              "gameRank": 11
+              "gameRank": 8
             }
           ]
         },
@@ -412,7 +418,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
@@ -445,7 +451,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             }
           ]
         },
@@ -469,7 +475,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             }
           ]
         },
@@ -484,7 +490,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
@@ -517,7 +523,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             }
           ]
         },
@@ -532,7 +538,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
@@ -541,7 +547,7 @@
               "slug": "ucla-bruins",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
               "score": null,
-              "gameRank": 6
+              "gameRank": 14
             }
           ]
         },
@@ -565,7 +571,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             }
           ]
         },
@@ -589,7 +595,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             }
           ]
         },
@@ -604,7 +610,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
@@ -613,7 +619,7 @@
               "slug": "indiana-hoosiers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png",
               "score": null,
-              "gameRank": 23
+              "gameRank": 19
             }
           ]
         },
@@ -637,7 +643,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             }
           ]
         },
@@ -652,7 +658,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
@@ -676,7 +682,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
@@ -700,7 +706,7 @@
               "slug": "michigan-state-spartans",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png",
               "score": null,
-              "gameRank": 11
+              "gameRank": 8
             },
             {
               "winner": false,
@@ -709,7 +715,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             }
           ]
         },
@@ -724,7 +730,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
@@ -733,7 +739,7 @@
               "slug": "usc-trojans",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
               "score": null,
-              "gameRank": 18
+              "gameRank": 22
             }
           ]
         },
@@ -757,7 +763,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             }
           ]
         },
@@ -781,7 +787,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             }
           ]
         },
@@ -796,7 +802,7 @@
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
               "score": null,
-              "gameRank": 21
+              "gameRank": 18
             },
             {
               "winner": false,
