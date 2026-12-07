@@ -122,6 +122,11 @@
         "miya_resume_category": "6-8 Seed",
         "miya_resume_rank": 27
     },
+    "grantley_cbb": {
+        "proj_rank": "29",
+        "proj_record": "23-9",
+        "proj_seed": "8"
+    },
     "haslametrics": {
         "haslam_rating": "26",
         "seed": "7"
@@ -446,8 +451,8 @@
         "rank": "23"
     },
     "time": {
-        "iso_time": "2026-12-07T12:09:16.421887",
-        "time": "Dec. 7 at 12:09 PM"
+        "iso_time": "2026-12-07T12:14:01.827720",
+        "time": "Dec. 7 at 12:14 PM"
     },
     "trank": {
         "torvik_NET": "22",
