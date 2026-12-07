@@ -419,6 +419,9 @@
     "massey_ratings": {
         "massey_rank": 23
     },
+    "ncaa": {
+        "net_rank": "31"
+    },
     "next_game": {
         "away_team": "Nebraska",
         "away_team_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
@@ -443,8 +446,8 @@
         "rank": "23"
     },
     "time": {
-        "iso_time": "2026-12-07T09:12:44.240657",
-        "time": "Dec. 7 at 9:12 AM"
+        "iso_time": "2026-12-07T12:09:16.421887",
+        "time": "Dec. 7 at 12:09 PM"
     },
     "trank": {
         "torvik_NET": "22",
