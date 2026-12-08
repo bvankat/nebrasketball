@@ -9,7 +9,7 @@
                 "date": "12/05/2026",
                 "location": "Away",
                 "opponent": "Creighton",
-                "opponent_NET": "53",
+                "opponent_NET": "54",
                 "opponent_rank": null,
                 "result": "W",
                 "score": "78-73"
@@ -39,7 +39,7 @@
                 "date": "12/02/2026",
                 "location": "Home",
                 "opponent": "Ohio St.",
-                "opponent_NET": "60",
+                "opponent_NET": "63",
                 "opponent_rank": null,
                 "result": "L",
                 "score": "75-85"
@@ -63,7 +63,7 @@
                 "date": "11/02/2026",
                 "location": "Home",
                 "opponent": "Le Moyne",
-                "opponent_NET": "325",
+                "opponent_NET": "327",
                 "opponent_rank": null,
                 "result": "W",
                 "score": "106-64"
@@ -72,7 +72,7 @@
                 "date": "11/11/2026",
                 "location": "Home",
                 "opponent": "Lindenwood",
-                "opponent_NET": "297",
+                "opponent_NET": "296",
                 "opponent_rank": null,
                 "result": "W",
                 "score": "94-60"
@@ -81,7 +81,7 @@
                 "date": "11/18/2026",
                 "location": "Home",
                 "opponent": "South Dakota",
-                "opponent_NET": "284",
+                "opponent_NET": "286",
                 "opponent_rank": null,
                 "result": "W",
                 "score": "73-47"
@@ -422,11 +422,18 @@
         ],
         "sos": 140
     },
+    "kpi_sports": {
+        "kpi_ranking": 29
+    },
     "massey_ratings": {
         "massey_rank": 26
     },
     "ncaa": {
         "net_rank": "31"
+    },
+    "ncaa_wab": {
+        "ncaa_wab_rank": 36,
+        "ncaa_wab_score": "0.87"
     },
     "next_game": {
         "away_team": "Nebraska",
@@ -452,8 +459,8 @@
         "rank": "24"
     },
     "time": {
-        "iso_time": "2026-12-08T08:33:09.502669",
-        "time": "Dec. 8 at 8:33 AM"
+        "iso_time": "2026-12-08T09:02:17.382388",
+        "time": "Dec. 8 at 9:02 AM"
     },
     "trank": {
         "torvik_NET": "23",
