@@ -66,6 +66,7 @@ if ( data.ncaa ) {
 	const delta = yesterdayData && yesterdayData.ncaa ? getDeltaHTML(data.ncaa.net_rank, yesterdayData.ncaa.net_rank) : '';
 console.log('NCAA NET delta:', delta, 'Current:', data.ncaa.net_rank, 'Yesterday:', yesterdayData?.ncaa?.net_rank);
 document.getElementById('ncaa-net').innerHTML = delta + data.ncaa.net_rank; 
+	document.getElementById('net-footnote').innerHTML = "[1] NCAA released first NET ratings Dec. 7."; 
 } else if (data.trank) {
 	const delta = yesterdayData && yesterdayData.trank ? getDeltaHTML(data.trank.torvik_NET, yesterdayData.trank.torvik_NET) : '';
 	console.log('Torvik NET delta:', delta, 'Current:', data.trank.torvik_NET, 'Yesterday:', yesterdayData?.trank?.torvik_NET);
