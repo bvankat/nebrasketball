@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T08:34:19.077215",
+  "lastUpdated": "2026-12-10T10:40:23.960832",
   "teams": {
     "nebraska-cornhuskers": {
       "espn_id": "158",
@@ -276,7 +276,7 @@
           ]
         },
         {
-          "date": "2026-12-09T01:00Z",
+          "date": "2026-12-09T01:09Z",
           "seasontype": 2,
           "competitors": [
             {
@@ -285,16 +285,22 @@
               "team_nickname": "Penn State",
               "slug": "penn-state-nittany-lions",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
-              "score": null,
+              "score": {
+                "value": 69.0,
+                "displayValue": "69"
+              },
               "gameRank": 99
             },
             {
-              "winner": false,
+              "winner": true,
               "team_id": "158",
               "team_nickname": "Nebraska",
               "slug": "nebraska-cornhuskers",
               "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
-              "score": null,
+              "score": {
+                "value": 98.0,
+                "displayValue": "98"
+              },
               "gameRank": 24
             }
           ]
