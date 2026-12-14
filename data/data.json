@@ -142,12 +142,12 @@
     },
     "grantley_cbb": {
         "proj_rank": "21",
-        "proj_record": "25-7",
+        "proj_record": null,
         "proj_seed": "6"
     },
     "haslametrics": {
         "haslam_rating": "25",
-        "seed": "4"
+        "seed": "NA"
     },
     "jthom_analytics": {
         "games": [
@@ -430,10 +430,10 @@
         "sos": 67
     },
     "kpi_sports": {
-        "kpi_ranking": 13
+        "kpi_ranking": 15
     },
     "massey_ratings": {
-        "massey_rank": 26
+        "massey_rank": 16
     },
     "ncaa": {
         "net_rank": "21"
@@ -454,7 +454,7 @@
         "coaches_rank": 20
     },
     "sports_reference": {
-        "SRS_rank": 24
+        "SRS_rank": 27
     },
     "teamrankings": {
         "make_tournament": "91.1%",
@@ -466,8 +466,8 @@
         "rank": "18"
     },
     "time": {
-        "iso_time": "2026-12-14T03:52:11.500190",
-        "time": "Dec. 14 at 3:52 AM"
+        "iso_time": "2026-12-14T08:28:37.270717",
+        "time": "Dec. 14 at 8:28 AM"
     },
     "trank": {
         "torvik_NET": "20",
