@@ -9,7 +9,7 @@
                 "date": "12/05/2026",
                 "location": "Away",
                 "opponent": "Creighton",
-                "opponent_NET": "44",
+                "opponent_NET": "51",
                 "opponent_rank": null,
                 "result": "W",
                 "score": "78-73"
@@ -30,7 +30,7 @@
                 "date": "11/15/2026",
                 "location": "Neutral",
                 "opponent": "Boise St.",
-                "opponent_NET": "88",
+                "opponent_NET": "87",
                 "opponent_rank": null,
                 "result": "W",
                 "score": "102-75"
@@ -39,7 +39,7 @@
                 "date": "11/22/2026",
                 "location": "Neutral",
                 "opponent": "Butler",
-                "opponent_NET": "84",
+                "opponent_NET": "85",
                 "opponent_rank": null,
                 "result": "W",
                 "score": "76-74"
@@ -48,7 +48,7 @@
                 "date": "12/02/2026",
                 "location": "Home",
                 "opponent": "Ohio St.",
-                "opponent_NET": "57",
+                "opponent_NET": "63",
                 "opponent_rank": null,
                 "result": "L",
                 "score": "75-85"
@@ -57,7 +57,7 @@
                 "date": "12/08/2026",
                 "location": "Away",
                 "opponent": "Penn St.",
-                "opponent_NET": "99",
+                "opponent_NET": "111",
                 "opponent_rank": null,
                 "result": "W",
                 "score": "98-69"
@@ -66,7 +66,7 @@
                 "date": "12/12/2026",
                 "location": "Neutral",
                 "opponent": "Missouri",
-                "opponent_NET": "61",
+                "opponent_NET": "59",
                 "opponent_rank": null,
                 "result": "W",
                 "score": "83-75*"
@@ -89,7 +89,7 @@
                 "date": "11/11/2026",
                 "location": "Home",
                 "opponent": "Lindenwood",
-                "opponent_NET": "282",
+                "opponent_NET": "284",
                 "opponent_rank": null,
                 "result": "W",
                 "score": "94-60"
@@ -107,7 +107,7 @@
                 "date": "11/25/2026",
                 "location": "Home",
                 "opponent": "Southern U.",
-                "opponent_NET": "331",
+                "opponent_NET": "324",
                 "opponent_rank": null,
                 "result": "W",
                 "score": "101-72"
@@ -125,7 +125,7 @@
                 "date": "12/20/2026",
                 "location": "Home",
                 "opponent": "FDU",
-                "opponent_NET": "234",
+                "opponent_NET": "237",
                 "opponent_rank": null,
                 "result": "W",
                 "score": "99-57"
@@ -142,19 +142,24 @@
         "bpi": 11.0,
         "chance_round_32": "",
         "chance_sweet_16": "",
-        "non_con_sos": 133.0,
+        "non_con_sos": 130.0,
         "proj_tourney_seed": 5.0,
-        "proj_win_loss_conf": "13.8-6.2",
-        "proj_win_loss_overall": "25.8-6.2",
-        "projected_tournament_order": "19",
-        "sor": 19.0,
-        "sos": 85.0
+        "proj_win_loss_conf": "13.7-6.3",
+        "proj_win_loss_overall": "25.7-6.3",
+        "projected_tournament_order": "20",
+        "sor": 20.0,
+        "sos": 87.0
     },
     "espn_bracketology": {
         "seed": "4"
     },
+    "evanmiya": {
+        "miya_rating": 23,
+        "miya_resume_category": "6-8 Seed",
+        "miya_resume_rank": 21
+    },
     "grantley_cbb": {
-        "proj_rank": "14",
+        "proj_rank": "15",
         "proj_record": null,
         "proj_seed": "4"
     },
@@ -167,169 +172,273 @@
             {
                 "date": "11/02",
                 "opponent": "Le Moyne",
-                "team_win_prob": 0.9955089311558823
+                "team_win_prob": 0.9955064443753652
             },
             {
                 "date": "11/07",
                 "opponent": "Providence",
-                "team_win_prob": 0.8020225352001453
+                "team_win_prob": 0.8045507155945294
             },
             {
                 "date": "11/11",
                 "opponent": "Lindenwood",
-                "team_win_prob": 0.993997151675249
+                "team_win_prob": 0.9939949208830824
             },
             {
                 "date": "11/15",
                 "opponent": "Boise State",
-                "team_win_prob": 0.8642958450269368
+                "team_win_prob": 0.864064728832589
             },
             {
                 "date": "11/18",
                 "opponent": "South Dakota",
-                "team_win_prob": 0.9912942062111552
+                "team_win_prob": 0.991171416217343
             },
             {
                 "date": "11/22",
                 "opponent": "Butler",
-                "team_win_prob": 0.8815357009144255
+                "team_win_prob": 0.8800277068385929
             },
             {
                 "date": "11/25",
                 "opponent": "Southern",
-                "team_win_prob": 0.9952577284166793
+                "team_win_prob": 0.995090873820049
             },
             {
                 "date": "12/02",
                 "opponent": "Ohio State",
-                "team_win_prob": 0.7894623951422005
+                "team_win_prob": 0.7973857341104139
             },
             {
                 "date": "12/05",
                 "opponent": "Creighton",
-                "team_win_prob": 0.5720648604087404
+                "team_win_prob": 0.5836638640366197
             },
             {
                 "date": "12/08",
                 "opponent": "Penn State",
-                "team_win_prob": 0.8712165483027969
+                "team_win_prob": 0.8822048486705715
             },
             {
                 "date": "12/12",
                 "opponent": "Missouri",
-                "team_win_prob": 0.8002263184820746
+                "team_win_prob": 0.7995524203297896
             },
             {
                 "date": "12/17",
                 "opponent": "Mount St. Mary's",
-                "team_win_prob": 0.9974649853481804
+                "team_win_prob": 0.9974596703656609
             },
             {
                 "date": "12/20",
                 "opponent": "Fairleigh Dickinson",
-                "team_win_prob": 0.9931678613631484
+                "team_win_prob": 0.9931558461434168
             },
             {
                 "date": "12/30",
                 "opponent": "New Haven",
-                "team_win_prob": 0.9977156962029607
+                "team_win_prob": 0.9977645023820668
             },
             {
                 "date": "01/02",
                 "opponent": "Michigan State",
-                "team_win_prob": 0.6101382367083121
+                "team_win_prob": 0.5946575273252812
             },
             {
                 "date": "01/05",
                 "opponent": "Michigan",
-                "team_win_prob": 0.7797237484806933
+                "team_win_prob": 0.7776373705241935
             },
             {
                 "date": "01/10",
                 "opponent": "Oregon",
-                "team_win_prob": 0.7365849410841234
+                "team_win_prob": 0.7328112302771529
             },
             {
                 "date": "01/13",
                 "opponent": "Washington",
-                "team_win_prob": 0.8415049748143241
+                "team_win_prob": 0.8382994065106009
             },
             {
                 "date": "01/16",
                 "opponent": "Iowa",
-                "team_win_prob": 0.799943926054228
+                "team_win_prob": 0.7965170052134884
             },
             {
                 "date": "01/19",
                 "opponent": "Illinois",
-                "team_win_prob": 0.1179978497423969
+                "team_win_prob": 0.1170165297342119
             },
             {
                 "date": "01/22",
                 "opponent": "UCLA",
-                "team_win_prob": 0.6032829891632174
+                "team_win_prob": 0.5932114653131744
             },
             {
                 "date": "01/26",
                 "opponent": "Purdue",
-                "team_win_prob": 0.5959085031923363
+                "team_win_prob": 0.5930435999779546
             },
             {
                 "date": "01/30",
                 "opponent": "Iowa",
-                "team_win_prob": 0.6003188762255964
+                "team_win_prob": 0.5952028131312761
             },
             {
                 "date": "02/06",
                 "opponent": "Indiana",
-                "team_win_prob": 0.5596538425052285
+                "team_win_prob": 0.548955287537385
             },
             {
                 "date": "02/09",
                 "opponent": "Maryland",
-                "team_win_prob": 0.7766912705921396
+                "team_win_prob": 0.7740594289087389
             },
             {
                 "date": "02/12",
                 "opponent": "Penn State",
-                "team_win_prob": 0.9473951645069998
+                "team_win_prob": 0.9522399335467184
             },
             {
                 "date": "02/16",
                 "opponent": "Rutgers",
-                "team_win_prob": 0.8826176641005017
+                "team_win_prob": 0.8819891414968419
             },
             {
                 "date": "02/20",
                 "opponent": "Michigan State",
-                "team_win_prob": 0.3702238364631836
+                "team_win_prob": 0.3552830320715076
             },
             {
                 "date": "02/23",
                 "opponent": "USC",
-                "team_win_prob": 0.7034658127109501
+                "team_win_prob": 0.6973957726090914
             },
             {
                 "date": "02/27",
                 "opponent": "Northwestern",
-                "team_win_prob": 0.9167848624336568
+                "team_win_prob": 0.9164758212740391
             },
             {
                 "date": "03/03",
                 "opponent": "Wisconsin",
-                "team_win_prob": 0.7167155340635621
+                "team_win_prob": 0.702401216321384
             },
             {
                 "date": "03/07",
                 "opponent": "Minnesota",
-                "team_win_prob": 0.8346395143314065
+                "team_win_prob": 0.8323065592486387
             }
         ],
-        "proj_record": "26.6-7.6",
+        "proj_record": "26.4-7.7",
         "seed": "5"
     },
+    "kenpom": {
+        "conference_record": "13-7",
+        "overall_record": "25-7",
+        "rating": 14,
+        "record": "12-1",
+        "remaining_games": [
+            {
+                "date": "Wed Dec 30",
+                "opponent": "New Haven",
+                "prob": "99.9%"
+            },
+            {
+                "date": "Sat Jan 2",
+                "opponent": "Michigan St.",
+                "prob": "63%"
+            },
+            {
+                "date": "Tue Jan 5",
+                "opponent": "Michigan",
+                "prob": "80%"
+            },
+            {
+                "date": "Sun Jan 10",
+                "opponent": "Oregon",
+                "prob": "72%"
+            },
+            {
+                "date": "Wed Jan 13",
+                "opponent": "Washington",
+                "prob": "81%"
+            },
+            {
+                "date": "Sat Jan 16",
+                "opponent": "Iowa",
+                "prob": "76%"
+            },
+            {
+                "date": "Tue Jan 19",
+                "opponent": "Illinois",
+                "prob": "16%"
+            },
+            {
+                "date": "Fri Jan 22",
+                "opponent": "UCLA",
+                "prob": "63%"
+            },
+            {
+                "date": "Tue Jan 26",
+                "opponent": "Purdue",
+                "prob": "59%"
+            },
+            {
+                "date": "Sat Jan 30",
+                "opponent": "Iowa",
+                "prob": "56%"
+            },
+            {
+                "date": "Sat Feb 6",
+                "opponent": "Indiana",
+                "prob": "57%"
+            },
+            {
+                "date": "Tue Feb 9",
+                "opponent": "Maryland",
+                "prob": "75%"
+            },
+            {
+                "date": "Fri Feb 12",
+                "opponent": "Penn St.",
+                "prob": "94%"
+            },
+            {
+                "date": "Tue Feb 16",
+                "opponent": "Rutgers",
+                "prob": "85%"
+            },
+            {
+                "date": "Sat Feb 20",
+                "opponent": "Michigan St.",
+                "prob": "41%"
+            },
+            {
+                "date": "Tue Feb 23",
+                "opponent": "USC",
+                "prob": "69%"
+            },
+            {
+                "date": "Sat Feb 27",
+                "opponent": "Northwestern",
+                "prob": "89%"
+            },
+            {
+                "date": "Wed Mar 3",
+                "opponent": "Wisconsin",
+                "prob": "68%"
+            },
+            {
+                "date": "Sun Mar 7",
+                "opponent": "Minnesota",
+                "prob": "77%"
+            }
+        ],
+        "sos": 155
+    },
     "kpi_sports": {
-        "kpi_ranking": 15
+        "kpi_ranking": 19
     },
     "massey_ratings": {
         "massey_rank": 15
@@ -338,8 +447,8 @@
         "net_rank": "14"
     },
     "ncaa_wab": {
-        "ncaa_wab_rank": 20,
-        "ncaa_wab_score": "2.15"
+        "ncaa_wab_rank": 21,
+        "ncaa_wab_score": "2.06"
     },
     "next_game": {
         "away_team": "New Haven",
@@ -353,28 +462,28 @@
         "coaches_rank": 17
     },
     "sports_reference": {
-        "SRS_rank": 17
+        "SRS_rank": 18
     },
     "teamrankings": {
-        "make_tournament": "97.0%",
+        "make_tournament": "96.3%",
         "most_likely_seed": "4",
-        "proj_conf_record": "13.4-6.6",
+        "proj_conf_record": "13.3-6.7",
         "projected_bid_pct": "100%",
         "projected_losses": "6",
         "projected_wins": "26",
-        "rank": "13"
+        "rank": "14"
     },
     "time": {
-        "iso_time": "2026-12-22T14:22:36.698658",
-        "time": "Dec. 22 at 2:22 PM"
+        "iso_time": "2026-12-23T09:24:49.467695",
+        "time": "Dec. 23 at 9:24 AM"
     },
     "trank": {
-        "torvik_NET": "14",
+        "torvik_NET": "13",
         "trank": 15,
         "trank_make_tourney": 99.6,
         "trank_proj_record": "25-7 (13-7)",
         "trank_seed": "4",
-        "wab_rank": 16,
+        "wab_rank": 17,
         "wab_score": "+2.5"
     }
 }
