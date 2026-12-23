@@ -474,8 +474,12 @@
         "rank": "14"
     },
     "time": {
-        "iso_time": "2026-12-23T09:24:49.467695",
-        "time": "Dec. 23 at 9:24 AM"
+        "iso_time": "2026-12-23T12:12:08.650172",
+        "time": "Dec. 23 at 12:12 PM"
+    },
+    "tourney_odds": {
+        "seed": "4",
+        "status": "Tournament Lock"
     },
     "trank": {
         "torvik_NET": "13",
