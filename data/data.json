@@ -474,8 +474,8 @@
         "rank": "14"
     },
     "time": {
-        "iso_time": "2026-12-28T15:58:39.189621",
-        "time": "Dec. 28 at 3:58 PM"
+        "iso_time": "2026-12-28T16:07:35.625627",
+        "time": "Dec. 28 at 4:07 PM"
     },
     "tourney_odds": {
         "seed": "4",
@@ -489,5 +489,16 @@
         "trank_seed": "4",
         "wab_rank": 17,
         "wab_score": "+2.5"
+    },
+    "warrennolan": {
+        "current_conf_record": "1-1",
+        "elo": "16",
+        "nolan_net": "14",
+        "quadrant_1": "1-0",
+        "quadrant_2": "5-1",
+        "quadrant_3": "0-0",
+        "quadrant_4": "6-0",
+        "record": "12-1",
+        "rpi": "35"
     }
 }
